@@ -1,0 +1,13 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+imbalanced-learn>=0.11
+xgboost>=2.0
+shap>=0.44
+matplotlib>=3.7
+seaborn>=0.13
+joblib>=1.3
+streamlit>=1.30
+lifelines>=0.27
+kagglehub>=0.3
